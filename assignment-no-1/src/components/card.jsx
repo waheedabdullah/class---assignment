@@ -20,7 +20,7 @@ const [card3, setCard3] = useState("blue");
         </div>
 
         <button onClick={() => setCard1("purple")}>
-          Change Color
+          Change Color.
         </button>
 
       </div>
@@ -36,7 +36,7 @@ const [card3, setCard3] = useState("blue");
         </div>
 
         <button onClick={() => setCard2("orange")}>
-          Change Color
+          Change Color.
         </button>
 
       </div>
@@ -52,7 +52,7 @@ const [card3, setCard3] = useState("blue");
         </div>
 
         <button onClick={() => setCard3("pink")}>
-          Change Color
+          Change Color.
         </button>
 
       </div>
